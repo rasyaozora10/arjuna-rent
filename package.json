@@ -1,0 +1,26 @@
+{
+  "name": "arjuna-rentcar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Website rental mobil Arjuna Rent Car Semarang (versi uji coba)",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node server/index.js --port=3001",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "seed": "node server/seed.js --reset",
+    "test:api": "node scripts/api-test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.0"
+  }
+}
